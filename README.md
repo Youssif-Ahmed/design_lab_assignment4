@@ -204,7 +204,7 @@ boxes:
 
 Screenshots / video of the detection in `rqt_image_view`:
 
-| Face detected | raw image |
+| raw image | Face detected |
 |---------------|-------------------|
 | ![detection](docs/detection.png) | ![echo](docs/raw_detection.png) |
 
